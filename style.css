@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+h1{
+  text-align: center; 
+  color: goldenrod;
+   font-size: 40px; 
+}
+
+hr{
+ width: 10%;
+ height: 1px;
+ color: black;
+}
+
+img{
+  text-align: center;
+  border: 13px solid black;
+}
+
+h2{
+  color: goldenrod;
+  text-align: center;
+   font-size: 35px; 
+}
+
+img{
+ display: block;
+ margin: auto;
+}
+
+ul{
+  display: block;
+ margin: auto;
+  width: 300px
+    
+  
+}
+
+h3{
+  color: black;
+   font-size: 30px; 
+}
+  
+li{
+    font-size: 30px;
+}
